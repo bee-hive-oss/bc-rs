@@ -1,0 +1,8 @@
+{
+  "args": [
+    "-q"
+  ],
+  "stdin": "2^8\n",
+  "expect_exit": 0,
+  "expect_stdout": "256\n"
+}

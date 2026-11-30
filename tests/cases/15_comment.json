@@ -1,0 +1,8 @@
+{
+  "args": [
+    "-q"
+  ],
+  "stdin": "/*c*/ 3+1\n",
+  "expect_exit": 0,
+  "expect_stdout": "4\n"
+}

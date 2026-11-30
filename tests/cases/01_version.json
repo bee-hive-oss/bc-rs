@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--version"
+  ],
+  "expect_exit": 0,
+  "stdout_contains": [
+    "bc 1.08.2",
+    "Free Software Foundation"
+  ]
+}
