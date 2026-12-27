@@ -3,7 +3,7 @@ FROM docker.io/library/rust:1.100.0-slim-trixie
 # Build dependencies for the checksummed GNU bc 1.08.2 reference,
 # plus tools the official suite and starter harness need.
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    ed python3 ca-certificates curl make gcc libc6-dev \
+    ed python3 ca-certificates curl make gcc libc6-dev texinfo \
     && rm -rf /var/lib/apt/lists/*
 
 RUN rustup component add clippy
