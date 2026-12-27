@@ -8,3 +8,16 @@ auto = true                       # automatic SCOREBOARD.md rows
 
 [tests]
 command = "./check.sh"            # the public test command, run on GitHub and on Levo
+
+[github_ci]
+reference = "/usr/local/bin/bc"
+tool = "bc 1.08.2"
+
+[github_ci.counts]
+GNU_SELFCHECK = { total = 19, min = 19 }
+GNU_TESTSUITE = { total = 19, min = 0 }
+
+[site]
+description = "A planned Rust port of GNU bc."
+upstream = "GNU bc 1.08.2"
+status = "planned"
