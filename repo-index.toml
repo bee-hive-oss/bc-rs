@@ -21,3 +21,4 @@ GNU_TESTSUITE = { total = 19, min = 0 }
 description = "A planned Rust port of GNU bc."
 upstream = "GNU bc 1.08.2"
 status = "planned"
+license = "GPL-3.0-or-later"
