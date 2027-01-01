@@ -3,7 +3,7 @@
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![0/19](https://img.shields.io/badge/official_suite-0%2F19-lightgrey)](SCOREBOARD.md)
 
-Part of [Bee Hive OSS](https://beehive-oss.pages.dev).
+Part of [Bee Hive OSS](https://beehiveoss.org).
 
 bc-rs is a faithful Rust port of GNU bc 1.08.2. The current official-suite score is 0/19. The full history is in [SCOREBOARD.md](SCOREBOARD.md).
 
